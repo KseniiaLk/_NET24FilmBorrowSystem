@@ -1,0 +1,6 @@
+@_NET24FilmBorrowSystem_HostAddress = http://localhost:5270
+
+GET {{_NET24FilmBorrowSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
